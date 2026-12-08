@@ -1,0 +1,56 @@
+{
+  "scope": "8 selected suspicious frames with immediately adjacent original images; not an exhaustive truth-labelled audit",
+  "method": "Image-only manual inspection; no hardware-clock-based replacement or code/report modification",
+  "conclusion": "No clearly readable real PC-clock backwards step was confirmed in these selected cases. Most are overlapping display digit transitions; one is a clear character classification error. Agreement/confidence does not establish OCR ground truth.",
+  "items": [
+    {
+      "frame_number": 2942,
+      "classification": "overlapping_display_digits",
+      "manual_observation": "当前两眼均有旧/新数字笔画重叠；左 OCR 的 1796190559018 不是可唯一辨识的画面数字。后帧 2943 可读 1796190554011。",
+      "evidence": "manual_review_evidence/audit_timestamp_2942.jpg"
+    },
+    {
+      "frame_number": 3200,
+      "classification": "overlapping_display_digits",
+      "manual_observation": "两眼均出现 4/9 等叠影，OCR 共同读成 1796190569018；前后帧的秒位在 63..64 递进，中间约 5 秒跳变为识别假象。",
+      "evidence": "manual_review_evidence/audit_timestamp_3200.jpg"
+    },
+    {
+      "frame_number": 3387,
+      "classification": "overlapping_display_digits",
+      "manual_observation": "秒边界 0/1 与末位数字叠影；OCR 读成 1796190570009，后帧 3388 清楚为 1796190571009。不能以中间混合字形判定真实回退。",
+      "evidence": "manual_review_evidence/audit_timestamp_3387.jpg"
+    },
+    {
+      "frame_number": 2800,
+      "classification": "overlapping_display_digits",
+      "manual_observation": "从 ...5489xxx 到 ...5490xxx 的更新过程中，旧秒位和新毫秒位叠加。当前 1796190548011 为混合字符识别，右眼已被引擎判 unstable。",
+      "evidence": "manual_review_evidence/audit_timestamp_2800.jpg"
+    },
+    {
+      "frame_number": 3119,
+      "classification": "overlapping_display_digits",
+      "manual_observation": "从 ...560978 到下一秒 ...561011 的显示更新中，中间帧秒位/毫秒位有重影；两眼一致误读 1796190560018。",
+      "evidence": "manual_review_evidence/audit_timestamp_3119.jpg"
+    },
+    {
+      "frame_number": 1385,
+      "classification": "overlapping_display_digits",
+      "manual_observation": "当前帧可见 7/8 叠加笔画；前帧清楚 1796190497944，后帧清楚 1796190498044。中间 1796190498994 的跳变与随后回退不构成真实时钟跳变证据。",
+      "evidence": "manual_review_evidence/audit_timestamp_1385.jpg"
+    },
+    {
+      "frame_number": 1675,
+      "classification": "clear_ocr_character_error",
+      "manual_observation": "当前两眼人工可读 1796190508394；左 OCR 将 3 识为 8，输出 1796190508894。右 OCR 与画面一致。只作人工审计注释，不回写报告。",
+      "evidence": "manual_review_evidence/audit_timestamp_1675.jpg"
+    },
+    {
+      "frame_number": 2513,
+      "classification": "overlapping_display_digits",
+      "manual_observation": "当前两眼末段有明显旧/新数字叠影；前帧 1796190538394，后帧 1796190538448。左右 OCR 分别输出 ...538899 与 ...538999，均不能视为唯一真实读数。",
+      "evidence": "manual_review_evidence/audit_timestamp_2513.jpg"
+    }
+  ],
+  "mechanism_limit": "Original images show overlapping strokes. This audit cannot separately identify terminal rendering, LCD response, or camera exposure integration as the cause."
+}

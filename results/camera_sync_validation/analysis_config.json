@@ -1,0 +1,23 @@
+{
+  "roi_left": [
+    0.12,
+    0.36,
+    0.24,
+    0.19
+  ],
+  "roi_right": [
+    0.58,
+    0.36,
+    0.24,
+    0.19
+  ],
+  "start_frame": 1,
+  "end_frame": null,
+  "stride": 1,
+  "max_frames": null,
+  "confidence_threshold": 0.85,
+  "sensor_row_readout_us": null,
+  "exposure_duration_us": null,
+  "display_latency_us": null,
+  "screen_update_period_us": null
+}
